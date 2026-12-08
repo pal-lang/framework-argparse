@@ -1,6 +1,6 @@
 {
   "name": "@pal-lang/framework-argparse",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PAL framework plugin for argparse: the subcommands a Python command-line program declares, and their handlers.",
   "license": "Apache-2.0",
   "keywords": [
@@ -49,7 +49,7 @@
     "test": "node --test \"test/**/*.test.js\""
   },
   "devDependencies": {
-    "@pal-lang/cli": "0.1.0",
-    "@pal-lang/sdk": "0.1.0"
+    "@pal-lang/cli": "0.1.1",
+    "@pal-lang/sdk": "0.1.1"
   }
 }
